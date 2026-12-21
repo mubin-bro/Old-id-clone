@@ -26,5 +26,7 @@
 ### 1. Clone the repo
 
 ```bash
+# F-Droid থেকে Termux:API অ্যাপ ইনস্টল করে তারপর:
+pkg install termux-api
 git clone https://github.com/mubin-bro/Old-id-clone.git
 cd Old-id-clone
